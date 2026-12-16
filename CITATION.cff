@@ -4,7 +4,7 @@ type: software
 title: "Nontrivial Kihel Quintuples and Rational Non-Extendibility"
 authors:
   - name: "Discovery Lab"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-16"
 repository-code: "https://github.com/yukari-C-byte/kihel-quintuples"
 license: Apache-2.0
@@ -15,7 +15,7 @@ preferred-citation:
     - name: "Discovery Lab"
   year: 2026
   month: 12
-  version: "1.0.0"
-  notes: "Independent mathematical preprint, version 1.0.0, 16 December 2026."
-  url: "https://github.com/yukari-C-byte/kihel-quintuples/releases/tag/v1.0.0"
+  version: "1.0.1"
+  notes: "Independent mathematical preprint, version 1.0.1, 16 December 2026."
+  url: "https://github.com/yukari-C-byte/kihel-quintuples/releases/tag/v1.0.1"
   license: CC-BY-4.0

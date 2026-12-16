@@ -16,23 +16,24 @@
 
 \title[Kihel quintuples]{Nontrivial Kihel Quintuples and Rational~Non-Extendibility}
 \author{Discovery Lab}
-\date{December 16, 2026}
+\date{December 16, 2026. Preprint, version 1.0.1.}
 \subjclass[2020]{Primary 11D25, Secondary 11D72}
 \keywords{Diophantine tuples, fourth powers, elliptic curves}
-\thanks{Discovery Lab is an independent research project. AI agents developed
-the constructions and proofs, wrote the code, and carried out the internal
-checks. This preprint has not undergone formal human peer review.}
+\thanks{AI agents developed the constructions and proofs, wrote the code,
+drafted the manuscript and conducted internal reviews.
+This preprint has not undergone formal human peer review.}
 
 \begin{document}
 
 \begin{abstract}
 We construct five distinct positive integers such that adding the same
 nonzero integer to each product of four gives a fourth power. Both signs
-of the shift occur. For negative shifts we obtain infinitely many such
-sets up to rational scaling. None of these sets admits a rational sixth
-entry at its original shift, even with rational fourth roots allowed.
-We use chords and tangents on an elliptic curve to produce a family
-for which a single obstruction modulo~$11$ rules out all extensions.
+of the shift occur. For negative shifts we construct an infinite family
+of quintuples, distinct up to rational scaling. No member of this family
+admits a rational sixth entry at its original shift, even if we allow
+rational fourth roots. We construct the family using chords and tangents
+on an elliptic curve and rule out extensions by a single obstruction
+modulo~$11$.
 \end{abstract}
 
 \maketitle
@@ -85,7 +86,7 @@ Table~\ref{examples} proves the first assertion of Theorem~\ref{main}
 by direct multiplication. In each pair of columns $y_i$ is the root
 corresponding to the omission of $a_i$, so
 $y_i^4=t+\prod_{j\ne i}a_j$. Each quintuple has greatest common
-divisor one. In both positive examples, $t$ itself is a fourth power,
+divisor one. In both examples with positive shift, $t$ is a fourth power,
 so $u=0$ satisfies the rational extension condition.
 
 \begin{table}[htb]
@@ -171,7 +172,7 @@ $v_p(q)$ for the exponent of the prime $p$ in the numerator minus
 its exponent in the denominator. A rational number is $11$-integral
 if its reduced denominator is prime to $11$. We reduce such numbers
 modulo $11$ by inverting the denominator and call those with nonzero
-reduction units.
+reduction \emph{units}.
 
 \begin{lemma}\label{orbit}
 There are infinitely many distinct values of $x$ satisfying
@@ -295,8 +296,8 @@ Table~\ref{examples}, the finite residue calculations for the negative
 example, and Lemma~\ref{local} under its stated hypotheses. The passage
 from the family to those hypotheses and the proof of infinitude in
 Lemma~\ref{orbit} remain unformalized. An exact arithmetic program
-reproduces the examples and the finite search and checks the first
-five steps of the construction.
+reproduces the examples and the finite search. It also checks the first
+five terms of the construction.
 
 \begin{thebibliography}{9}
 \bibitem{AKV}

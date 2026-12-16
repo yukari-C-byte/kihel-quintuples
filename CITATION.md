@@ -1,6 +1,6 @@
 # How to cite
 
-Discovery Lab. *Nontrivial Kihel Quintuples and Rational Non-Extendibility*. Independent mathematical preprint, version 1.0.0, 16 December 2026. [GitHub Release](https://github.com/yukari-C-byte/kihel-quintuples/releases/tag/v1.0.0).
+Discovery Lab. *Nontrivial Kihel Quintuples and Rational Non-Extendibility*. Independent mathematical preprint, version 1.0.1, 16 December 2026. [GitHub Release](https://github.com/yukari-C-byte/kihel-quintuples/releases/tag/v1.0.1).
 
 ~~~bibtex
 @misc{DiscoveryLab2026KihelQuintuples,
@@ -8,8 +8,8 @@ Discovery Lab. *Nontrivial Kihel Quintuples and Rational Non-Extendibility*. Ind
   title = {{Nontrivial Kihel Quintuples and Rational Non-Extendibility}},
   year = {2026},
   month = dec,
-  note = {Preprint, version 1.0.0},
-  url = {https://github.com/yukari-C-byte/kihel-quintuples/releases/tag/v1.0.0}
+  note = {Preprint, version 1.0.1},
+  url = {https://github.com/yukari-C-byte/kihel-quintuples/releases/tag/v1.0.1}
 }
 ~~~
 

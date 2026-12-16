@@ -1,6 +1,8 @@
 # Nontrivial Kihel Quintuples and Rational Non-Extendibility
 
-**Discovery Lab** · Independent preprint · v1.0.0 · 16 December 2026
+**Discovery Lab** · Independent preprint · [v1.0.1](https://github.com/yukari-C-byte/kihel-quintuples/releases/tag/v1.0.1) · 16 December 2026
+
+[Download PDF](https://github.com/yukari-C-byte/kihel-quintuples/releases/download/v1.0.1/kihel-quintuples.pdf) · [Complete source ZIP](https://github.com/yukari-C-byte/kihel-quintuples/releases/download/v1.0.1/kihel-quintuples-v1.0.1.zip) · [Checksums](https://github.com/yukari-C-byte/kihel-quintuples/releases/download/v1.0.1/SHA256SUMS-release.txt)
 
 [Read the paper](kihel-quintuples.pdf) · [LaTeX](paper.tex) · [Verification](VERIFICATION.md) · [Attribution](CREDITS.md) · [How to cite](CITATION.md) · [Revision history](CHANGELOG.md)
 
@@ -15,7 +17,7 @@ $$
 
 Omitting 8281 gives the fourth power $819^4$ after the shift. The other four omissions give $1092^4$, $1911^4$, $2457^4$ and $5733^4$.
 
-**Theorem 1** gives infinitely many negative-shift examples, distinct even up to permutation and positive rational scaling. Each keeps its own shift when testing whether a sixth entry can be adjoined. Even allowing rational entries and rational fourth roots, no such extension exists. The shifts can vary across the family. In the two positive examples, zero is a possible rational sixth entry.
+**Theorem 1** gives an infinite family of quintuples with negative shifts, distinct even up to permutation and positive rational scaling. No member of this family admits a rational sixth entry at its original shift, even if we allow rational fourth roots. The shift may vary from one quintuple to another. In both examples with positive shift, zero is a possible rational sixth entry.
 
 The proof constructs parameters by chords and tangents and rules out extensions modulo 11. Lean checks the three examples, the finite obstruction and Lemma 3 under its residue hypotheses. The infinite construction and the verification of those hypotheses for the family are in the paper.
 
@@ -30,10 +32,10 @@ pdflatex -halt-on-error paper.tex
 
 The output is `paper.pdf`. The [verification guide](VERIFICATION.md) gives the Python and Lean commands. [SHA256SUMS](SHA256SUMS) lists the files in this version, excluding the manifest itself.
 
-AI agents developed the mathematical arguments and code and performed internal checks. This preprint has not undergone formal human peer review.
+AI agents developed the mathematical arguments, wrote the code, drafted the manuscript and conducted internal reviews. This preprint has not undergone formal human peer review.
 
 ## Citation and reuse
 
-Discovery Lab. *Nontrivial Kihel Quintuples and Rational Non-Extendibility*. Preprint, version 1.0.0, 16 December 2026. [Release and downloads](https://github.com/yukari-C-byte/kihel-quintuples/releases/tag/v1.0.0) · [CITATION.cff](CITATION.cff)
+Discovery Lab. *Nontrivial Kihel Quintuples and Rational Non-Extendibility*. Preprint, version 1.0.1, 16 December 2026. [Release and downloads](https://github.com/yukari-C-byte/kihel-quintuples/releases/tag/v1.0.1) · [CITATION.cff](CITATION.cff)
 
 The paper and documentation are available under CC BY 4.0. The Lean and Python code and repository configuration are available under Apache-2.0. See the [licenses and font notices](LICENSE.md).

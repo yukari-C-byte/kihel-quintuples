@@ -10,12 +10,12 @@ After the change of variables $(u,v)=(X/9,Y/27)$, the curve and starting point a
 
 ## Contribution
 
-The paper gives explicit choices of five factors, a reciprocal pairing for negative shifts, and a sequence of rational parameters with controlled reduction. A common local obstruction rules out all rational extensions at the respective shifts. The three examples witness the same existence assertion. A search for related constructions and extension results may miss an equivalent family presented in different coordinates.
+The paper gives three explicit quintuples. For negative shifts, we combine a reciprocal pairing with a sequence of rational parameters with prescribed reduction. A common local obstruction rules out a rational sixth entry for each member of this family at its original shift. Both examples with positive shift admit zero as a rational sixth entry. An equivalent family may appear in the literature in different coordinates.
 
 ## Research practice
 
 Discovery Lab is the project name used for citation. The project lead set the scope and retains responsibility for decisions about dissemination. AI agents using OpenAI's Codex carried out autonomous mathematical exploration, proof development, programming, Lean formalization, literature comparisons and drafting. Separate agents checked the arguments and repeated computations using shared evidence. These checks can share blind spots. The work has not undergone formal human peer review.
 
-The comparisons above describe the sources examined and do not establish worldwide priority. The cited authors and the tool provider have no role as collaborators or endorsers.
+The comparisons above do not establish priority.
 
 The [verification guide](VERIFICATION.md) distinguishes the formal statements from the written proofs. External tools and libraries retain their own terms. The PDF embeds font subsets from Latin Modern and AMSFonts. See the [licenses and font notices](LICENSE.md) for the terms of reuse.
