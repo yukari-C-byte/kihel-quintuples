@@ -1,0 +1,326 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[expansion=false]{microtype}
+\usepackage{amssymb,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Nontrivial Kihel Quintuples and Rational Non-Extendibility},
+  pdfauthor={Discovery Lab}
+}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+
+\title[Kihel quintuples]{Nontrivial Kihel Quintuples and Rational~Non-Extendibility}
+\author{Discovery Lab}
+\date{December 16, 2026}
+\subjclass[2020]{Primary 11D25, Secondary 11D72}
+\keywords{Diophantine tuples, fourth powers, elliptic curves}
+\thanks{Discovery Lab is an independent research project. AI agents developed
+the constructions and proofs, wrote the code, and carried out the internal
+checks. This preprint has not undergone formal human peer review.}
+
+\begin{document}
+
+\begin{abstract}
+We construct five distinct positive integers such that adding the same
+nonzero integer to each product of four gives a fourth power. Both signs
+of the shift occur. For negative shifts we obtain infinitely many such
+sets up to rational scaling. None of these sets admits a rational sixth
+entry at its original shift, even with rational fourth roots allowed.
+We use chords and tangents on an elliptic curve to produce a family
+for which a single obstruction modulo~$11$ rules out all extensions.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+For integers $k>1$ and $t$, Kihel and Kihel \cite[Definition~1]{KK}
+call a set $A$ of distinct positive integers a $P_t^{(k)}$-set if
+\[
+  \prod_{a\in I}a+t=y_I^k,\qquad y_I\in\Z,
+  \qquad\text{for every } I\subseteq A \text{ with } |I|=k.
+\]
+They ask whether such a set exists with $|A|>k\ge4$ \cite[p.~99]{KK}.
+For $t=0$, any collection of distinct positive $k$th powers suffices.
+We consider nonzero shifts and call a five-element $P_t^{(4)}$-set a
+\emph{Kihel quintuple} at shift $t$.
+
+\begin{theorem}\label{main}
+Kihel quintuples with positive fourth roots exist for shifts of either
+sign. Moreover, there is an infinite family of such quintuples $A$
+with negative shifts $t$. No two sets in the family are positive
+rational multiples of one another. For each $(A,t)$ in the family
+there is no $u\in\Q$ satisfying
+\[
+  uabc+t\in\{y^4:y\in\Q\}
+  \qquad\text{for all distinct }a,b,c\in A.
+\]
+\end{theorem}
+
+Thus each member of the family is maximal under inclusion at its
+original shift, even allowing rational entries and roots. The shift
+may vary with $A$.
+
+For $k=4$, Kihel and Kihel \cite[Theorem~2]{KK} show that the sets
+$\{1,2,3,4\}$ and $\{1,2,5,8\}$ cannot be extended to quintuples at
+shifts $-8$ and $1$, respectively. Tsang and Yip \cite[Theorem~1.5]{TY}
+give upper bounds for the cardinality of $P_t^{(k)}$-sets for $k\ge3$
+and $t\ne0$.
+
+Andra\v{s}ek, Kazalicki and Vlah \cite{AKV} construct rational
+quadruples in which each \emph{pair} product plus one is a fourth
+power. Here each product of four omits just one entry. This lets us
+recover the entries from the roots and the shift by a single identity.
+For negative shifts we choose two pairs of roots with a common product
+in such a way that a local obstruction persists throughout the family.
+
+\section{Constructing the five entries}
+
+Table~\ref{examples} proves the first assertion of Theorem~\ref{main}
+by direct multiplication. In each pair of columns $y_i$ is the root
+corresponding to the omission of $a_i$, so
+$y_i^4=t+\prod_{j\ne i}a_j$. Each quintuple has greatest common
+divisor one. In both positive examples, $t$ itself is a fourth power,
+so $u=0$ satisfies the rational extension condition.
+
+\begin{table}[htb]
+\caption{Three Kihel quintuples and their fourth roots}\label{examples}
+\centering
+\begin{tabular}{@{}r@{\quad}rr@{\qquad}rr@{\qquad}rr@{}}
+\toprule
+&\multicolumn{2}{c}{$t=7020^4$}
+&\multicolumn{2}{c}{$t=38220^4$}
+&\multicolumn{2}{c}{$t=-63^2\cdot273^4$}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+$i$&$a_i$&$y_i$&$a_i$&$y_i$&$a_i$&$y_i$\\
+\midrule
+1&56784 &28080&152100 &114660&8281&819\\
+2&3536  &56160&5070   &267540&7938&1092\\
+3&450000&16848&7022925&49140 &5265&1911\\
+4&507   &91260&13312  &210210&3185&2457\\
+5&767637&14820&360150 &92820 &169 &5733\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{From roots to entries}
+Given rationals $s,z_1,\ldots,z_{k+1}$, suppose the $M_i=z_i^k-s$
+are positive and distinct. Positive rationals $b_i$ satisfying
+$M_i=\prod_{j\ne i}b_j$ exist if and only if
+\begin{equation}\label{inv}
+  \prod_{i=1}^{k+1}M_i=L^k\qquad\text{for some }L\in\Q_{>0}.
+\end{equation}
+Indeed, each $b_j$ occurs in $k$ of the products. Conversely, setting
+$b_i=L/M_i$ gives $\prod_i b_i=L$ and hence $\prod_{j\ne i}b_j=M_i$.
+Taking a positive integer $H$ that clears the denominators of the $b_i$,
+the $z_i$ and $s$ gives integer entries $a_i=Hb_i$, roots $Hz_i$ and
+shift $t=H^ks$.
+
+\subsection{Positive shifts}
+Take $k=4$, $s=1$ and write $z_i=p_i/q_i>1$ in lowest terms with
+$q_i>0$. Since the denominators in \eqref{inv} are fourth powers, we
+need only make the prime exponents in the five integers $p_i^4-q_i^4$
+sum to multiples of four. The first two examples in Table~\ref{examples}
+come from the respective choices of $(z_1,\ldots,z_5)$, $L$ and $H$
+\[
+\begin{array}{lll}
+ (4,8,12/5,13,19/9)   & L=6188/3  & H=7020,\\
+ (3,7,9/7,11/2,17/7)  & L=15600/49 & H=38220.
+\end{array}
+\]
+For the first row, the product in \eqref{inv} simplifies to
+$(2^2\cdot3\cdot5\cdot7\cdot13\cdot17)^4/45^4$. Among the $24$ reduced
+fractions $p/q$ with $1\le q<p\le19$ and no prime divisor of $p^4-q^4$
+above $17$, three five-element subsets satisfy \eqref{inv}, including
+both rows above.
+
+\subsection{Negative shifts}
+Set $d=63$, $s=-d^2$ and $M(u)=u^4+d^2$. The identity
+\[
+   M(u)M(d/u)=d^2\bigl(u^2+(d/u)^2\bigr)^2
+\]
+suggests using two reciprocal pairs. We take $(7,9)$ as one pair
+and $4$ as the unpaired root, since $7\cdot9=d$, $7^2+9^2=130$
+and $M(4)=65^2$. This leaves the other pair free to vary subject to
+\begin{equation}\label{param}
+   z=(x,4,7,9,d/x),\qquad x^2+(d/x)^2=2r^2,\qquad x,r\in\Q_{>0}.
+\end{equation}
+Indeed,
+\[
+   \prod_i M(z_i)=d^4(2r^2)^2\cdot130^2\cdot65^2=(130dr)^4.
+\]
+Whenever the $z_i$ are distinct, \eqref{inv} therefore gives a quintuple
+\begin{equation}\label{set}
+  b_i=\frac{130dr}{M(z_i)},\qquad a_i=Hb_i,\qquad t=-d^2H^4.
+\end{equation}
+The last example in Table~\ref{examples} has $(x,r,H)=(3,15,273)$.
+The ratio $a_1/a_2=65^2/(x^4+d^2)$ decreases strictly with $x>0$.
+Since a single unordered set up to scaling gives at most $20$ ordered
+ratios of distinct entries, infinitely many values of $x$ suffice.
+
+\section{An infinite family of parameters}
+
+To retain the obstruction to extension of the example $x=3$, we
+shall impose $x^2\equiv9\pmod{11}$. For $q\in\Q^\times$ write
+$v_p(q)$ for the exponent of the prime $p$ in the numerator minus
+its exponent in the denominator. A rational number is $11$-integral
+if its reduced denominator is prime to $11$. We reduce such numbers
+modulo $11$ by inverting the denominator and call those with nonzero
+reduction units.
+
+\begin{lemma}\label{orbit}
+There are infinitely many distinct values of $x$ satisfying
+\eqref{param} with $x^2\equiv9\pmod{11}$ and all five $z_i$ distinct.
+\end{lemma}
+
+\begin{proof}
+Consider the elliptic curve and point
+\[
+ E\colon Y^2=X^3+AX,\qquad A=4d^2=126^2,\qquad P=(18,540).
+\]
+The substitution $(u,v)=(X/9,Y/27)$ gives the curve $v^2=u^3+196u$
+and point $(2,20)$ recorded in the LMFDB \cite{LM}. We seek points
+with $X$ twice a rational square and $(X,Y)\equiv(7,1)\pmod{11}$.
+
+Write $-B$ for the reflection of $B$ in the horizontal axis. If a
+nonvertical line $Y=mX+c$ meets $E$ at $B,C,-D$, counting multiplicities,
+put $B*C=D$. Substitution gives the cubic $X^3-m^2X^2+(A-2mc)X-c^2$, so
+\begin{equation}\label{chord}
+ X_D=m^2-X_B-X_C,\quad Y_D=m(X_B-X_D)-Y_B,\quad X_BX_CX_D=c^2.
+\end{equation}
+Thus for rational points $B,C$ we again obtain a rational point.
+For $B=C$ the tangent has slope $(3X_B^2+A)/(2Y_B)$, giving
+\begin{equation}\label{double}
+ X_{B*B}=\frac{(X_B^2-A)^2}{4X_B(X_B^2+A)}
+         =\left(\frac{X_B^2-A}{2Y_B}\right)^2.
+\end{equation}
+
+Put $U=P*P$, $T=P*U$, $V_0=U*U$ and $V_{j+1}=V_j*V_j$ for $j\ge0$.
+By \eqref{chord} and \eqref{double}, $X_U=5184/25$,
+$X_{V_0}=2737277761/181710400$, and modulo~$11$
+\[
+ P\equiv(7,1),\quad U\equiv(1,9),\quad T\equiv(6,5),\quad V_0\equiv(3,5).
+\]
+We have $v_2(X_{V_0})=-6$. If $v=v_2(X_B)<0$, then
+$v_2(X_B^2\pm A)=2v$ since $A$ is integral. In particular $Y_B\ne0$
+and \eqref{double} gives $v_2(X_{B*B})=4v-(2+3v)=v-2$.
+Thus all $X_{V_j}$ are positive rational squares, distinguished by
+their valuations $-6-2j$.
+
+Modulo $11$ the tangent operation interchanges $(3,5)$ and $(3,-5)$,
+with $2Y$ a unit at each step. Choose $W_j$ from $\{V_j,-V_j\}$ to
+have reduction $(3,5)$. For $Q_j=W_j*(-T)$ the chord has endpoints
+with abscissae $3$ and $6$ modulo $11$, so its slope is $11$-integral.
+Formula~\eqref{chord} gives $Q_j\equiv(7,1)$. All these abscissae
+are nonzero. Since $X_P=2\cdot3^2$ and $X_U$ is a square, the product
+identity in \eqref{chord} shows that $X_T$ is twice a rational square.
+Applying it to $W_j,-T$ shows the same for $X_{Q_j}$.
+
+If the $Q_j$ took only finitely many values, the pairs $-T,-Q_j$
+would determine only finitely many lines. Their abscissae reduce to
+$6$ and $7$, so each line is nonvertical and meets $E$ in at most
+three points. Yet these lines contain all the distinct $W_j$.
+Consequently there are infinitely many $Q_j$, and hence infinitely many
+abscissae, since each has at most two ordinates.
+
+For $(X,Y)=Q_j$ take $x=\sqrt{X/2}$ and $r=|Y|/(2X)$. These are
+positive rationals and
+\[
+  2r^2=\frac{X^2+4d^2}{2X}=x^2+(d/x)^2,\qquad
+  x^2=X/2\equiv9\pmod{11}.
+\]
+Only finitely many $x$ satisfy $x=d/x$ or make either $x$ or $d/x$
+equal to $4$, $7$ or $9$.
+\end{proof}
+
+\section{Rational non-extendibility}
+
+\begin{lemma}\label{local}
+Let $\tau$ and $c_i$ for $i\in\{1,3,4,7,9\}$ be $11$-integral
+rationals with $\tau\equiv-1$ and $c_i\equiv i$ modulo $11$. There is
+no $u\in\Q$ such that every $c_i u+\tau$ is a rational fourth power.
+\end{lemma}
+
+\begin{proof}
+The fourth powers modulo $11$ form the set $S=\{0,1,3,4,5,9\}$.
+An $11$-integral rational fourth power reduces into $S$, since its
+fourth root is also $11$-integral. If $u$ is $11$-integral, imposing
+$iu-1\in S$ modulo $11$ successively for $i=1,3,4,9$ reduces the
+set of possible residues for $u$ in four steps to
+\[
+ \{1,2,4,5,6,10\},\quad\{2,4,5\},\quad\{4\},\quad\varnothing.
+\]
+If the reduced denominator of $u$ is divisible by $11$, then $1/u$
+reduces to zero. Thus $c_1+\tau/u$ is a unit,
+and the quotient
+\[
+  \frac{c_7u+\tau}{c_1u+\tau}=\frac{c_7+\tau/u}{c_1+\tau/u}
+  \equiv7\pmod{11}
+\]
+would be a rational fourth power, contradicting $7\notin S$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+It remains to rule out rational extensions for the infinitely many
+scaling classes given by \eqref{set} and Lemma~\ref{orbit}.
+Multiply the entries and the proposed sixth entry by $273/H$.
+Multiplying the shift by $(273/H)^4$ preserves the fourth power
+conditions over $\Q$. The five entries are now $273b_i$ and the shift
+is $\tau=-63^2\cdot273^4\equiv-1\pmod{11}$.
+
+Since $x^2\equiv3^2$, the numbers $x$ and $d/x$ are units and
+\eqref{param} gives $r^2\equiv15^2$. The five denominators $M(z_i)$
+in \eqref{set} have the same residues as at $x=3$, where they are
+$4050,4225,6370,10530,198450$, all units. Thus, for a single sign
+$\varepsilon\in\{1,-1\}$ determined by $r\equiv\varepsilon\,15$,
+the last example of Table~\ref{examples} gives
+\[
+  (273b_1,\ldots,273b_5)\equiv\varepsilon(9,7,7,6,4)\pmod{11}.
+\]
+The ten triple products have residues $\varepsilon\{1,3,4,7,8,9,10\}$.
+Multiplying both the triple products and the proposed sixth entry
+by $\varepsilon$ leaves their products unchanged. We now have a
+coefficient for each residue $1,3,4,7,9$, so Lemma~\ref{local}
+excludes the extension. This also proves the assertion for $x=3$.
+\end{proof}
+
+\subsection*{Verification}
+The accompanying Lean proofs verify the three quintuples in
+Table~\ref{examples}, the finite residue calculations for the negative
+example, and Lemma~\ref{local} under its stated hypotheses. The passage
+from the family to those hypotheses and the proof of infinitude in
+Lemma~\ref{orbit} remain unformalized. An exact arithmetic program
+reproduces the examples and the finite search and checks the first
+five steps of the construction.
+
+\begin{thebibliography}{9}
+\bibitem{AKV}
+A.~Andra\v{s}ek, M.~Kazalicki and D.~Vlah,
+\href{https://doi.org/10.1007/s11139-026-01439-w}{\emph{Quartic rational
+Diophantine quadruples and the Euler surface}},
+Ramanujan J. \textbf{70} (2026), article~62.
+
+\bibitem{KK}
+A.~Kihel and O.~Kihel,
+\href{https://www.fq.math.ca/Scanned/39-2/kihel.pdf}{\emph{Sets in which
+the product of any $K$ elements increased by $t$ is a $k$th-power}},
+Fibonacci Quart. \textbf{39} (2001), no.~2, 98--100.
+
+\bibitem{LM}
+The LMFDB Collaboration, \emph{The L-functions and Modular Forms Database},
+\href{https://www.lmfdb.org/EllipticCurve/Q/1568/}{elliptic curve 1568.e4
+over $\Q$}, accessed December~16, 2026.
+
+\bibitem{TY}
+K.~M. Tsang and C.~H. Yip,
+\href{https://doi.org/10.1007/s40993-026-00709-2}{\emph{Bipartite
+Diophantine tuples and their applications}},
+Res. Number Theory \textbf{12} (2026), article~16.
+\end{thebibliography}
+
+\end{document}

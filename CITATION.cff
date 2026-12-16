@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using the results or verification code."
+type: software
+title: "Nontrivial Kihel Quintuples and Rational Non-Extendibility"
+authors:
+  - name: "Discovery Lab"
+version: "1.0.0"
+date-released: "2026-12-16"
+repository-code: "https://github.com/yukari-C-byte/kihel-quintuples"
+license: Apache-2.0
+preferred-citation:
+  type: unpublished
+  title: "Nontrivial Kihel Quintuples and Rational Non-Extendibility"
+  authors:
+    - name: "Discovery Lab"
+  year: 2026
+  month: 12
+  version: "1.0.0"
+  notes: "Independent mathematical preprint, version 1.0.0, 16 December 2026."
+  url: "https://github.com/yukari-C-byte/kihel-quintuples/releases/tag/v1.0.0"
+  license: CC-BY-4.0
